@@ -136,7 +136,7 @@ Advanced troubleshooting and on-site commissioning.
 
 <span class="tag">CVE</span> <span class="c-bright">CVE-2026-12080</span> — QEMU guest-agent LPE (symlink-following, qga authorized-keys)
    reported &amp; credited by Red Hat · CVSS 7.3
-   <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a>
+   <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-12080-qemu-guest-agent-authorized-keys" target="_blank" rel="noopener">writeup</a>
 
 <span class="tag embargo">0DAY</span> <span class="c-bright">cloud-agent privilege escalation</span> — multiple, under disclosure
 
@@ -298,7 +298,7 @@ Troubleshooting avanzato e messa in servizio sul campo.
 
 <span class="tag">CVE</span> <span class="c-bright">CVE-2026-12080</span> — LPE in QEMU guest-agent (symlink following, authorized-keys qga)
    segnalata e accreditata da Red Hat · CVSS 7.3
-   <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a>
+   <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-12080-qemu-guest-agent-authorized-keys" target="_blank" rel="noopener">writeup</a>
 
 <span class="tag embargo">0DAY</span> <span class="c-bright">privilege escalation in cloud-agent</span> — multipli, sotto disclosure
 
