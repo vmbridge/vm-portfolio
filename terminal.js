@@ -106,6 +106,7 @@ Finds real, exploitable, novel bugs and reports them responsibly.
 Builds AI products and full-stack software.
 
   <span class="c-muted">published</span>  <span class="c-bright">CVE-2026-11837</span> — ansible.posix LPE, credited by Red Hat
+  <span class="c-muted">         </span>  <span class="c-bright">CVE-2026-12080</span> — QEMU guest-agent LPE, credited by Red Hat
   <span class="c-muted">also</span>       additional CVEs &amp; 0-days under coordinated disclosure
   <span class="c-muted">stack</span>      Go · Python · C/C++ · full-stack · AI/LLM
 
@@ -133,6 +134,10 @@ Advanced troubleshooting and on-site commissioning.
    reported &amp; credited by Red Hat
    <a href="https://access.redhat.com/security/cve/CVE-2026-11837" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-11837-ansible-posix-authorized-key" target="_blank" rel="noopener">writeup</a>
 
+<span class="tag">CVE</span> <span class="c-bright">CVE-2026-12080</span> — QEMU guest-agent LPE (symlink-following, qga authorized-keys)
+   reported &amp; credited by Red Hat · CVSS 7.3
+   <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a>
+
 <span class="tag embargo">0DAY</span> <span class="c-bright">cloud-agent privilege escalation</span> — multiple, under disclosure
 
 <span class="tag doi">DOI</span> <span class="c-bright">Captive Portal Security Analysis</span> — <a href="https://doi.org/10.5281/zenodo.19061528" target="_blank" rel="noopener">10.5281/zenodo.19061528</a>
@@ -145,6 +150,16 @@ Advanced troubleshooting and on-site commissioning.
   <dt>root cause</dt><dd>symlink-following chown on ~/.ssh/authorized_keys</dd>
   <dt>vendor</dt><dd>Red Hat — credit accepted</dd>
   <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-11837" target="_blank" rel="noopener">access.redhat.com</a></dd>
+</dl>
+
+<span class="c-amber">CVE-2026-12080</span>  <span class="c-muted">— published · credit: Valentino Paulon</span>
+<dl class="kv">
+  <dt>component</dt><dd>QEMU Guest Agent · guest-ssh-add-authorized-keys</dd>
+  <dt>class</dt><dd>local privilege escalation (CWE-59)</dd>
+  <dt>root cause</dt><dd>symlink following (dir-symlink + TOCTOU file-symlink race) → root-owned file</dd>
+  <dt>severity</dt><dd>CVSS 7.3 (AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H)</dd>
+  <dt>vendor</dt><dd>Red Hat — credit accepted</dd>
+  <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a></dd>
 </dl>`,
       services:
 `<span class="c-amber">// SECURITY &amp; IT</span>  <span class="c-muted">— Valentino</span>
@@ -253,6 +268,7 @@ Trova bug reali, sfruttabili, nuovi e li segnala responsabilmente.
 Costruisce prodotti AI e software full-stack.
 
   <span class="c-muted">pubblicato</span> <span class="c-bright">CVE-2026-11837</span> — LPE in ansible.posix, accreditata da Red Hat
+  <span class="c-muted">          </span> <span class="c-bright">CVE-2026-12080</span> — LPE in QEMU guest-agent, accreditata da Red Hat
   <span class="c-muted">inoltre</span>    altre CVE e 0-day sotto coordinated disclosure
   <span class="c-muted">stack</span>      Go · Python · C/C++ · full-stack · AI/LLM
 
@@ -280,6 +296,10 @@ Troubleshooting avanzato e messa in servizio sul campo.
    segnalata e accreditata da Red Hat
    <a href="https://access.redhat.com/security/cve/CVE-2026-11837" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-11837-ansible-posix-authorized-key" target="_blank" rel="noopener">writeup</a>
 
+<span class="tag">CVE</span> <span class="c-bright">CVE-2026-12080</span> — LPE in QEMU guest-agent (symlink following, authorized-keys qga)
+   segnalata e accreditata da Red Hat · CVSS 7.3
+   <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a>
+
 <span class="tag embargo">0DAY</span> <span class="c-bright">privilege escalation in cloud-agent</span> — multipli, sotto disclosure
 
 <span class="tag doi">DOI</span> <span class="c-bright">Captive Portal Security Analysis</span> — <a href="https://doi.org/10.5281/zenodo.19061528" target="_blank" rel="noopener">10.5281/zenodo.19061528</a>
@@ -292,6 +312,16 @@ Troubleshooting avanzato e messa in servizio sul campo.
   <dt>causa</dt><dd>chown che segue symlink su ~/.ssh/authorized_keys</dd>
   <dt>vendor</dt><dd>Red Hat — credit accettato</dd>
   <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-11837" target="_blank" rel="noopener">access.redhat.com</a></dd>
+</dl>
+
+<span class="c-amber">CVE-2026-12080</span>  <span class="c-muted">— pubblicata · credit: Valentino Paulon</span>
+<dl class="kv">
+  <dt>componente</dt><dd>QEMU Guest Agent · guest-ssh-add-authorized-keys</dd>
+  <dt>classe</dt><dd>local privilege escalation (CWE-59)</dd>
+  <dt>causa</dt><dd>symlink following (symlink su dir + race TOCTOU su file) → file di root</dd>
+  <dt>severità</dt><dd>CVSS 7.3 (AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H)</dd>
+  <dt>vendor</dt><dd>Red Hat — credit accettato</dd>
+  <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a></dd>
 </dl>`,
       services:
 `<span class="c-amber">// SICUREZZA &amp; IT</span>  <span class="c-muted">— Valentino</span>
@@ -375,7 +405,7 @@ testiamo la sicurezza (ICS/OT).</span> <span class="c-muted">prova</span> <span 
   };
   const t = k => T[lang][k];
 
-  const FILE_KEYS = { 'about.txt':'about','team.txt':'team','valentino.txt':'valentino','matteo.txt':'matteo','services.txt':'services','careers.txt':'careers','contact.txt':'contact','cve-2026-11837.md':'cve' };
+  const FILE_KEYS = { 'about.txt':'about','team.txt':'team','valentino.txt':'valentino','matteo.txt':'matteo','services.txt':'services','careers.txt':'careers','contact.txt':'contact','cve-2026-11837.md':'cve','cve-2026-12080.md':'cve' };
 
   /* ---------- commands ---------- */
   const COMMANDS = {
@@ -494,6 +524,7 @@ testiamo la sicurezza (ICS/OT).</span> <span class="c-muted">prova</span> <span 
     ['[0.00] init','ok'],['[0.21] mod variant-analysis.ko','ok'],
     ['[0.39] link OT/IT bridge','ok'],['[0.52] PLC-01 heartbeat — plant online','ok'],
     ['[0.60] arm cve-2026-11837 (symlink→chown)','armed'],
+    ['[0.64] arm cve-2026-12080 (qga symlink race)','armed'],
     ['[0.84] escalating privileges','root'],['[1.10] session ready','ok'],
   ];
   const STAT = { ok:'<span class="c-olive">ok</span>', armed:'<span class="c-amber2">armed</span>', root:'<span class="c-amber">root</span>' };
