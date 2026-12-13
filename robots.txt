@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vmbridge.github.io/vm-portfolio/sitemap.xml
+Sitemap: https://vmbridge.dev/sitemap.xml
