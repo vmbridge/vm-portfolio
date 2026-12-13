@@ -222,7 +222,7 @@ of these — and curious about the rest:
   · <span class="c-bright">industrial automation</span> — PLC, HMI/SCADA, OT
 
 Remote-friendly. Send what you've built or broken — code, CVEs,
-projects, anything real — to <a href="mailto:valentino.paulon88@gmail.com?subject=VMbridge%20application">valentino.paulon88@gmail.com</a>`,
+projects, anything real — to <a href="mailto:info@vmbridge.dev?subject=VMbridge%20application">info@vmbridge.dev</a>`,
       method:
 `<span class="c-muted"># how we work</span>
 
@@ -247,7 +247,8 @@ security (ICS/OT).</span> <span class="c-muted">try</span> <span class="c-amber2
       contact:
 `<span class="c-bright">Let's talk.</span>
 
-  Valentino   <a href="mailto:valentino.paulon88@gmail.com">valentino.paulon88@gmail.com</a>
+  Studio      <a href="mailto:info@vmbridge.dev">info@vmbridge.dev</a>
+  Valentino   <a href="mailto:m87@vmbridge.dev">m87@vmbridge.dev</a>
               <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">linkedin</a> · <a href="https://github.com/M8seven" target="_blank" rel="noopener">github</a>
   Matteo      <a href="mailto:teomueln@gmail.com">teomueln@gmail.com</a>
               <a href="https://www.linkedin.com/in/matteo-munafo/" target="_blank" rel="noopener">linkedin</a>
@@ -418,7 +419,7 @@ aree — e curiose verso le altre:
   · <span class="c-bright">automazione industriale</span> — PLC, HMI/SCADA, OT
 
 Da remoto. Mandaci cosa hai costruito o bucato — codice, CVE,
-progetti, roba concreta — a <a href="mailto:valentino.paulon88@gmail.com?subject=VMbridge%20candidatura">valentino.paulon88@gmail.com</a>`,
+progetti, roba concreta — a <a href="mailto:info@vmbridge.dev?subject=VMbridge%20candidatura">info@vmbridge.dev</a>`,
       method:
 `<span class="c-muted"># come lavoriamo</span>
 
@@ -443,7 +444,8 @@ testiamo la sicurezza (ICS/OT).</span> <span class="c-muted">prova</span> <span 
       contact:
 `<span class="c-bright">Parliamone.</span>
 
-  Valentino   <a href="mailto:valentino.paulon88@gmail.com">valentino.paulon88@gmail.com</a>
+  Studio      <a href="mailto:info@vmbridge.dev">info@vmbridge.dev</a>
+  Valentino   <a href="mailto:m87@vmbridge.dev">m87@vmbridge.dev</a>
               <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">linkedin</a> · <a href="https://github.com/M8seven" target="_blank" rel="noopener">github</a>
   Matteo      <a href="mailto:teomueln@gmail.com">teomueln@gmail.com</a>
               <a href="https://www.linkedin.com/in/matteo-munafo/" target="_blank" rel="noopener">linkedin</a>
