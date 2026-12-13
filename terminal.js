@@ -107,6 +107,7 @@ Builds AI products and full-stack software.
 
   <span class="c-muted">published</span>  <span class="c-bright">CVE-2026-11837</span> — ansible.posix LPE, credited by Red Hat
   <span class="c-muted">         </span>  <span class="c-bright">CVE-2026-12080</span> — QEMU guest-agent LPE, credited by Red Hat
+  <span class="c-muted">contrib.</span>   <span class="c-bright">CVE-2026-22874</span> — Gitea SSRF allow-list, contributor credit
   <span class="c-muted">stack</span>      Go · Python · C/C++ · full-stack · AI/LLM
 
   linkedin  <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">in/valentino-paulon</a>
@@ -137,6 +138,10 @@ Advanced troubleshooting and on-site commissioning.
    reported by Valentino · credited by Red Hat · CVSS 3.1: 7.3
    <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-12080-qemu-guest-agent-authorized-keys" target="_blank" rel="noopener">writeup</a>
 
+<span class="tag">CVE</span> <span class="c-bright">CVE-2026-22874</span> — Gitea SSRF (incomplete webhook/migration allow-list)
+   contributor credit on the Gitea advisory · CVSS 3.1: 9.6
+   <a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-2r5c-gw76-rh3w" target="_blank" rel="noopener">GHSA-2r5c-gw76-rh3w</a> · <a href="https://github.com/M8seven/cve-2026-22874-gitea-ssrf-allowlist" target="_blank" rel="noopener">writeup</a>
+
 <span class="tag doi">DOI</span> <span class="c-bright">Captive Portal Security Analysis</span> — <a href="https://doi.org/10.5281/zenodo.19061528" target="_blank" rel="noopener">10.5281/zenodo.19061528</a>
 <span class="tag doi">DOI</span> <span class="c-bright">Cross-Provider Fact Mesh</span> — <a href="https://doi.org/10.5281/zenodo.19061105" target="_blank" rel="noopener">10.5281/zenodo.19061105</a>`,
       cve:
@@ -160,6 +165,18 @@ Advanced troubleshooting and on-site commissioning.
   <dt>severity</dt><dd>7.3 HIGH · CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H</dd>
   <dt>vendor</dt><dd>Red Hat — credit accepted</dd>
   <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a></dd>
+</dl>
+
+<span class="c-amber">CVE-2026-22874</span>  <span class="c-muted">— published · contributor: Valentino Paulon</span>
+<dl class="kv">
+  <dt>component</dt><dd>Gitea · webhook and migration allow-list</dd>
+  <dt>class</dt><dd>server-side request forgery</dd>
+  <dt>cwe</dt><dd>CWE-918 · Server-Side Request Forgery (SSRF)</dd>
+  <dt>root cause</dt><dd>incomplete default allow-list filter (IPv6 transition addresses, cloud metadata)</dd>
+  <dt>severity</dt><dd>9.6 CRITICAL · CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</dd>
+  <dt>fixed in</dt><dd>Gitea 1.26.3</dd>
+  <dt>credit</dt><dd>contributor ("other") on the Gitea advisory</dd>
+  <dt>record</dt><dd><a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-2r5c-gw76-rh3w" target="_blank" rel="noopener">GHSA-2r5c-gw76-rh3w</a></dd>
 </dl>`,
       services:
 `<span class="c-amber">// SECURITY &amp; IT</span>  <span class="c-muted">— Valentino</span>
@@ -269,6 +286,7 @@ Costruisce prodotti AI e software full-stack.
 
   <span class="c-muted">pubblicato</span> <span class="c-bright">CVE-2026-11837</span> — LPE in ansible.posix, accreditata da Red Hat
   <span class="c-muted">          </span> <span class="c-bright">CVE-2026-12080</span> — LPE in QEMU guest-agent, accreditata da Red Hat
+  <span class="c-muted">contributo</span> <span class="c-bright">CVE-2026-22874</span> — SSRF nella allow-list di Gitea, credit come contributor
   <span class="c-muted">stack</span>      Go · Python · C/C++ · full-stack · AI/LLM
 
   linkedin  <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">in/valentino-paulon</a>
@@ -299,6 +317,10 @@ Troubleshooting avanzato e messa in servizio sul campo.
    segnalata da Valentino · accreditata da Red Hat · CVSS 3.1: 7.3
    <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-12080-qemu-guest-agent-authorized-keys" target="_blank" rel="noopener">writeup</a>
 
+<span class="tag">CVE</span> <span class="c-bright">CVE-2026-22874</span> — SSRF in Gitea (allow-list incompleta per webhook e migrazione)
+   credit come contributor nell'advisory di Gitea · CVSS 3.1: 9.6
+   <a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-2r5c-gw76-rh3w" target="_blank" rel="noopener">GHSA-2r5c-gw76-rh3w</a> · <a href="https://github.com/M8seven/cve-2026-22874-gitea-ssrf-allowlist" target="_blank" rel="noopener">writeup</a>
+
 <span class="tag doi">DOI</span> <span class="c-bright">Captive Portal Security Analysis</span> — <a href="https://doi.org/10.5281/zenodo.19061528" target="_blank" rel="noopener">10.5281/zenodo.19061528</a>
 <span class="tag doi">DOI</span> <span class="c-bright">Cross-Provider Fact Mesh</span> — <a href="https://doi.org/10.5281/zenodo.19061105" target="_blank" rel="noopener">10.5281/zenodo.19061105</a>`,
       cve:
@@ -322,6 +344,18 @@ Troubleshooting avanzato e messa in servizio sul campo.
   <dt>severità</dt><dd>7.3 HIGH · CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H</dd>
   <dt>vendor</dt><dd>Red Hat — credit accettato</dd>
   <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a></dd>
+</dl>
+
+<span class="c-amber">CVE-2026-22874</span>  <span class="c-muted">— pubblicata · contributor: Valentino Paulon</span>
+<dl class="kv">
+  <dt>componente</dt><dd>Gitea · allow-list di webhook e migrazione</dd>
+  <dt>classe</dt><dd>server-side request forgery</dd>
+  <dt>cwe</dt><dd>CWE-918 · Server-Side Request Forgery (SSRF)</dd>
+  <dt>causa</dt><dd>filtro di default incompleto (indirizzi di transizione IPv6, metadata cloud)</dd>
+  <dt>severità</dt><dd>9.6 CRITICAL · CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N</dd>
+  <dt>corretta in</dt><dd>Gitea 1.26.3</dd>
+  <dt>credit</dt><dd>contributor ("other") nell'advisory di Gitea</dd>
+  <dt>record</dt><dd><a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-2r5c-gw76-rh3w" target="_blank" rel="noopener">GHSA-2r5c-gw76-rh3w</a></dd>
 </dl>`,
       services:
 `<span class="c-amber">// SICUREZZA &amp; IT</span>  <span class="c-muted">— Valentino</span>
