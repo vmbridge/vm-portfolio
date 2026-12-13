@@ -76,7 +76,7 @@
   const scroll = () => { screen.scrollTop = screen.scrollHeight; };
   const escape = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 
-  /* ---------- i18n content (embargo-safe · no employer names) ---------- */
+  /* ---------- i18n content ---------- */
   const T = {
     en: {
       about:
@@ -92,7 +92,7 @@ PLCs and the plant floor. And we're growing.
 `<span class="c-muted"># the team</span>
 
 <span class="tag">VP</span> <span class="c-bright">Valentino Paulon</span> — security &amp; software
-   published CVEs, cloud-agent 0-days, full-stack &amp; AI · <span class="c-amber2">type valentino</span>
+   published CVEs, full-stack &amp; AI · <span class="c-amber2">type valentino</span>
 
 <span class="tag">MM</span> <span class="c-bright">Matteo Munafò</span> — industrial automation
    8y PLC/HMI/SCADA across railway, chemical, oil &amp; gas · <span class="c-amber2">type matteo</span>
@@ -102,12 +102,11 @@ PLCs and the plant floor. And we're growing.
 `<span class="c-bright">Valentino Paulon</span> — security researcher &amp; engineer
 <span class="c-muted">// privilege escalation · cloud-agent security · source-level research</span>
 
-Finds real, exploitable, novel bugs and reports them responsibly.
+Finds real, exploitable bugs and reports them responsibly.
 Builds AI products and full-stack software.
 
   <span class="c-muted">published</span>  <span class="c-bright">CVE-2026-11837</span> — ansible.posix LPE, credited by Red Hat
   <span class="c-muted">         </span>  <span class="c-bright">CVE-2026-12080</span> — QEMU guest-agent LPE, credited by Red Hat
-  <span class="c-muted">also</span>       additional CVEs &amp; 0-days under coordinated disclosure
   <span class="c-muted">stack</span>      Go · Python · C/C++ · full-stack · AI/LLM
 
   linkedin  <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">in/valentino-paulon</a>
@@ -128,17 +127,15 @@ Advanced troubleshooting and on-site commissioning.
 
   linkedin  <a href="https://www.linkedin.com/in/matteo-munafo/" target="_blank" rel="noopener">in/matteo-munafo</a>`,
       research:
-`<span class="c-muted"># Valentino — selected public work; more under coordinated disclosure</span>
+`<span class="c-muted"># Valentino — public work</span>
 
 <span class="tag">CVE</span> <span class="c-bright">CVE-2026-11837</span> — ansible.posix LPE (symlink-following chown)
-   reported &amp; credited by Red Hat
+   reported by Valentino · credited by Red Hat · CVSS 3.1: 7.3
    <a href="https://access.redhat.com/security/cve/CVE-2026-11837" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-11837-ansible-posix-authorized-key" target="_blank" rel="noopener">writeup</a>
 
 <span class="tag">CVE</span> <span class="c-bright">CVE-2026-12080</span> — QEMU guest-agent LPE (symlink-following, qga authorized-keys)
-   reported &amp; credited by Red Hat · CVSS 7.3
+   reported by Valentino · credited by Red Hat · CVSS 3.1: 7.3
    <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-12080-qemu-guest-agent-authorized-keys" target="_blank" rel="noopener">writeup</a>
-
-<span class="tag embargo">0DAY</span> <span class="c-bright">cloud-agent privilege escalation</span> — multiple, under disclosure
 
 <span class="tag doi">DOI</span> <span class="c-bright">Captive Portal Security Analysis</span> — <a href="https://doi.org/10.5281/zenodo.19061528" target="_blank" rel="noopener">10.5281/zenodo.19061528</a>
 <span class="tag doi">DOI</span> <span class="c-bright">Cross-Provider Fact Mesh</span> — <a href="https://doi.org/10.5281/zenodo.19061105" target="_blank" rel="noopener">10.5281/zenodo.19061105</a>`,
@@ -146,8 +143,10 @@ Advanced troubleshooting and on-site commissioning.
 `<span class="c-amber">CVE-2026-11837</span>  <span class="c-muted">— published · credit: Valentino Paulon</span>
 <dl class="kv">
   <dt>component</dt><dd>ansible.posix · authorized_key</dd>
-  <dt>class</dt><dd>local privilege escalation (CWE-59)</dd>
+  <dt>class</dt><dd>local privilege escalation</dd>
+  <dt>cwe</dt><dd>CWE-59 · Improper Link Resolution Before File Access</dd>
   <dt>root cause</dt><dd>symlink-following chown on ~/.ssh/authorized_keys</dd>
+  <dt>severity</dt><dd>7.3 HIGH · CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H</dd>
   <dt>vendor</dt><dd>Red Hat — credit accepted</dd>
   <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-11837" target="_blank" rel="noopener">access.redhat.com</a></dd>
 </dl>
@@ -155,9 +154,10 @@ Advanced troubleshooting and on-site commissioning.
 <span class="c-amber">CVE-2026-12080</span>  <span class="c-muted">— published · credit: Valentino Paulon</span>
 <dl class="kv">
   <dt>component</dt><dd>QEMU Guest Agent · guest-ssh-add-authorized-keys</dd>
-  <dt>class</dt><dd>local privilege escalation (CWE-59)</dd>
+  <dt>class</dt><dd>local privilege escalation</dd>
+  <dt>cwe</dt><dd>CWE-61 · UNIX Symbolic Link (Symlink) Following</dd>
   <dt>root cause</dt><dd>symlink following (dir-symlink + TOCTOU file-symlink race) → root-owned file</dd>
-  <dt>severity</dt><dd>CVSS 7.3 (AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H)</dd>
+  <dt>severity</dt><dd>7.3 HIGH · CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H</dd>
   <dt>vendor</dt><dd>Red Hat — credit accepted</dd>
   <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a></dd>
 </dl>`,
@@ -254,7 +254,7 @@ dal cloud, fino ai PLC e all'impianto. E stiamo crescendo.
 `<span class="c-muted"># il team</span>
 
 <span class="tag">VP</span> <span class="c-bright">Valentino Paulon</span> — sicurezza e software
-   CVE pubbliche, 0-day cloud-agent, full-stack e AI · <span class="c-amber2">scrivi valentino</span>
+   CVE pubbliche, full-stack e AI · <span class="c-amber2">scrivi valentino</span>
 
 <span class="tag">MM</span> <span class="c-bright">Matteo Munafò</span> — automazione industriale
    8 anni PLC/HMI/SCADA tra ferroviario, chimico, oil &amp; gas · <span class="c-amber2">scrivi matteo</span>
@@ -264,12 +264,11 @@ dal cloud, fino ai PLC e all'impianto. E stiamo crescendo.
 `<span class="c-bright">Valentino Paulon</span> — ricercatore di sicurezza e ingegnere
 <span class="c-muted">// privilege escalation · sicurezza cloud-agent · ricerca sul codice</span>
 
-Trova bug reali, sfruttabili, nuovi e li segnala responsabilmente.
+Trova bug reali e sfruttabili e li segnala responsabilmente.
 Costruisce prodotti AI e software full-stack.
 
   <span class="c-muted">pubblicato</span> <span class="c-bright">CVE-2026-11837</span> — LPE in ansible.posix, accreditata da Red Hat
   <span class="c-muted">          </span> <span class="c-bright">CVE-2026-12080</span> — LPE in QEMU guest-agent, accreditata da Red Hat
-  <span class="c-muted">inoltre</span>    altre CVE e 0-day sotto coordinated disclosure
   <span class="c-muted">stack</span>      Go · Python · C/C++ · full-stack · AI/LLM
 
   linkedin  <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">in/valentino-paulon</a>
@@ -290,17 +289,15 @@ Troubleshooting avanzato e messa in servizio sul campo.
 
   linkedin  <a href="https://www.linkedin.com/in/matteo-munafo/" target="_blank" rel="noopener">in/matteo-munafo</a>`,
       research:
-`<span class="c-muted"># Valentino — lavoro pubblico; altro sotto coordinated disclosure</span>
+`<span class="c-muted"># Valentino — lavoro pubblico</span>
 
 <span class="tag">CVE</span> <span class="c-bright">CVE-2026-11837</span> — LPE in ansible.posix (chown che segue symlink)
-   segnalata e accreditata da Red Hat
+   segnalata da Valentino · accreditata da Red Hat · CVSS 3.1: 7.3
    <a href="https://access.redhat.com/security/cve/CVE-2026-11837" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-11837-ansible-posix-authorized-key" target="_blank" rel="noopener">writeup</a>
 
 <span class="tag">CVE</span> <span class="c-bright">CVE-2026-12080</span> — LPE in QEMU guest-agent (symlink following, authorized-keys qga)
-   segnalata e accreditata da Red Hat · CVSS 7.3
+   segnalata da Valentino · accreditata da Red Hat · CVSS 3.1: 7.3
    <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-12080-qemu-guest-agent-authorized-keys" target="_blank" rel="noopener">writeup</a>
-
-<span class="tag embargo">0DAY</span> <span class="c-bright">privilege escalation in cloud-agent</span> — multipli, sotto disclosure
 
 <span class="tag doi">DOI</span> <span class="c-bright">Captive Portal Security Analysis</span> — <a href="https://doi.org/10.5281/zenodo.19061528" target="_blank" rel="noopener">10.5281/zenodo.19061528</a>
 <span class="tag doi">DOI</span> <span class="c-bright">Cross-Provider Fact Mesh</span> — <a href="https://doi.org/10.5281/zenodo.19061105" target="_blank" rel="noopener">10.5281/zenodo.19061105</a>`,
@@ -308,8 +305,10 @@ Troubleshooting avanzato e messa in servizio sul campo.
 `<span class="c-amber">CVE-2026-11837</span>  <span class="c-muted">— pubblicata · credit: Valentino Paulon</span>
 <dl class="kv">
   <dt>componente</dt><dd>ansible.posix · authorized_key</dd>
-  <dt>classe</dt><dd>local privilege escalation (CWE-59)</dd>
+  <dt>classe</dt><dd>local privilege escalation</dd>
+  <dt>cwe</dt><dd>CWE-59 · Improper Link Resolution Before File Access</dd>
   <dt>causa</dt><dd>chown che segue symlink su ~/.ssh/authorized_keys</dd>
+  <dt>severità</dt><dd>7.3 HIGH · CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H</dd>
   <dt>vendor</dt><dd>Red Hat — credit accettato</dd>
   <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-11837" target="_blank" rel="noopener">access.redhat.com</a></dd>
 </dl>
@@ -317,9 +316,10 @@ Troubleshooting avanzato e messa in servizio sul campo.
 <span class="c-amber">CVE-2026-12080</span>  <span class="c-muted">— pubblicata · credit: Valentino Paulon</span>
 <dl class="kv">
   <dt>componente</dt><dd>QEMU Guest Agent · guest-ssh-add-authorized-keys</dd>
-  <dt>classe</dt><dd>local privilege escalation (CWE-59)</dd>
+  <dt>classe</dt><dd>local privilege escalation</dd>
+  <dt>cwe</dt><dd>CWE-61 · UNIX Symbolic Link (Symlink) Following</dd>
   <dt>causa</dt><dd>symlink following (symlink su dir + race TOCTOU su file) → file di root</dd>
-  <dt>severità</dt><dd>CVSS 7.3 (AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H)</dd>
+  <dt>severità</dt><dd>7.3 HIGH · CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H</dd>
   <dt>vendor</dt><dd>Red Hat — credit accettato</dd>
   <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a></dd>
 </dl>`,

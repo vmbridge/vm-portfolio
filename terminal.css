@@ -66,7 +66,7 @@ body::before{ content:""; position:fixed; inset:0; z-index:0; pointer-events:non
 a, .lnk{ color:var(--acc2); text-decoration:none; border-bottom:1px solid rgba(125,211,223,.3) }
 a:hover, .lnk:hover{ border-bottom-color:var(--acc2); text-shadow:0 0 12px rgba(125,211,223,.4) }
 .tag{ color:#071119; background:var(--acc); font-weight:600; padding:0 7px; border-radius:3px; font-size:12px }
-.tag.embargo{ background:var(--err) } .tag.doi{ background:var(--ok) }
+.tag.doi{ background:var(--ok) }
 
 /* ascii banner — teal with pulsing glow */
 .banner{ line-height:1.05; font-weight:700; font-size:clamp(11px,2.4vw,17px);
