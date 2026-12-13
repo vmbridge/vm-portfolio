@@ -250,7 +250,7 @@ security (ICS/OT).</span> <span class="c-muted">try</span> <span class="c-amber2
   Studio      <a href="mailto:info@vmbridge.dev">info@vmbridge.dev</a>
   Valentino   <a href="mailto:m87@vmbridge.dev">m87@vmbridge.dev</a>
               <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">linkedin</a> · <a href="https://github.com/M8seven" target="_blank" rel="noopener">github</a>
-  Matteo      <a href="mailto:teomueln@gmail.com">teomueln@gmail.com</a>
+  Matteo      <a href="mailto:m98@vmbridge.dev">m98@vmbridge.dev</a>
               <a href="https://www.linkedin.com/in/matteo-munafo/" target="_blank" rel="noopener">linkedin</a>
 
 <span class="c-muted">remote-first · security · automation · ICS/OT security</span>`,
@@ -447,7 +447,7 @@ testiamo la sicurezza (ICS/OT).</span> <span class="c-muted">prova</span> <span 
   Studio      <a href="mailto:info@vmbridge.dev">info@vmbridge.dev</a>
   Valentino   <a href="mailto:m87@vmbridge.dev">m87@vmbridge.dev</a>
               <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">linkedin</a> · <a href="https://github.com/M8seven" target="_blank" rel="noopener">github</a>
-  Matteo      <a href="mailto:teomueln@gmail.com">teomueln@gmail.com</a>
+  Matteo      <a href="mailto:m98@vmbridge.dev">m98@vmbridge.dev</a>
               <a href="https://www.linkedin.com/in/matteo-munafo/" target="_blank" rel="noopener">linkedin</a>
 
 <span class="c-muted">da remoto · sicurezza · automazione · sicurezza ICS/OT</span>`,
