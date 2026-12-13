@@ -1,0 +1,32 @@
+/* VMbridge — plain view (#plain) · reuses the palette/fonts from terminal.css */
+
+#plain{ position:relative; z-index:2; max-width:1000px; margin:0 auto;
+  padding:44px clamp(14px,3.5vw,34px) 72px; border-top:1px solid var(--line); }
+
+#plain h1{ font-family:'IBM Plex Sans Condensed',system-ui,sans-serif; font-weight:600;
+  font-size:clamp(20px,4.4vw,28px); line-height:1.25; color:var(--bright);
+  letter-spacing:.01em; margin-bottom:30px; overflow-wrap:anywhere; }
+
+#plain section{ margin:0 0 30px; }
+
+#plain h2{ font-family:'IBM Plex Sans Condensed',system-ui,sans-serif; font-weight:600;
+  font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--acc);
+  padding-bottom:7px; margin-bottom:10px; border-bottom:1px solid var(--line); }
+
+/* blocks are written for monospace + preserved whitespace: keep it, but wrap long lines */
+#plain .block{ margin:0; white-space:pre-wrap; overflow-wrap:anywhere; word-break:break-word; }
+#plain .kv dd{ min-width:0; overflow-wrap:anywhere; }
+
+/* link in the terminal's hints row that jumps to #plain (last child of #hints) */
+.hints .plain-link{ margin-left:auto; align-self:center; font-size:12.5px; }
+
+@media(max-width:560px){
+  #plain{ padding-top:32px; font-size:14px; }
+  .hints .plain-link{ margin-left:0; }
+}
+
+/* readable contrast for muted text inside the plain view */
+#plain .c-muted, #plain .kv dt{ color:#7f98a6 }
+
+/* scrolling the terminal output must not chain into the page */
+.screen{ overscroll-behavior:contain }

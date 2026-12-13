@@ -10,7 +10,7 @@
   /* owner override: motion stays on even if the OS requests reduced motion */
   const reduce = false;
 
-  let lang = 'en';
+  let lang = document.documentElement.lang === 'it' ? 'it' : 'en';   /* each language has its own page */
 
   /* ---------- plant strip — the OT side of the bridge ---------- */
   const ot = (() => {
@@ -438,6 +438,7 @@ testiamo la sicurezza (ICS/OT).</span> <span class="c-muted">prova</span> <span 
     },
   };
   const t = k => T[lang][k];
+  window.VMB = { T, getLang: () => lang };
 
   const FILE_KEYS = { 'about.txt':'about','team.txt':'team','valentino.txt':'valentino','matteo.txt':'matteo','services.txt':'services','careers.txt':'careers','contact.txt':'contact','cve-2026-11837.md':'cve','cve-2026-12080.md':'cve' };
 
@@ -498,10 +499,12 @@ testiamo la sicurezza (ICS/OT).</span> <span class="c-muted">prova</span> <span 
       out(`<pre class="banner">${BANNER}</pre>`);
       out(t('langset')(l));
       block(t('intro'));
-      input.focus(); placeCaret();
+      input.focus({ preventScroll: true }); placeCaret();
     }
+    document.dispatchEvent(new CustomEvent('vmb:lang'));
   }
   langUI.querySelectorAll('button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l, true)));
+  if (lang !== 'en') setLang(lang, false);   /* initial language from <html lang> */
 
   /* ---------- history ---------- */
   const hist = []; let hi = -1;
@@ -537,7 +540,9 @@ testiamo la sicurezza (ICS/OT).</span> <span class="c-muted">prova</span> <span 
   input.addEventListener('keydown', e => {
     if (e.key==='ArrowUp'){ e.preventDefault(); if (hi>0){ input.value=hist[--hi]; placeCaret(); } }
     else if (e.key==='ArrowDown'){ e.preventDefault(); if (hi<hist.length-1){ input.value=hist[++hi]; } else { hi=hist.length; input.value=''; } placeCaret(); }
-    else if (e.key==='Tab'){ e.preventDefault();
+    else if (e.key==='Tab'){
+      if (!input.value) return;               /* empty prompt: let Tab move focus away */
+      e.preventDefault();
       const parts=input.value.split(/\s+/); const frag=parts[parts.length-1];
       const pool = (parts[0]==='cat' && parts.length>1) ? Object.keys(FILE_KEYS) : COMPLETIONS;
       const hit=pool.filter(c=>c.startsWith(frag));
@@ -545,7 +550,13 @@ testiamo la sicurezza (ICS/OT).</span> <span class="c-muted">prova</span> <span 
       else if (hit.length>1){ out(`<span class="c-muted">${hit.join('   ')}</span>`); }
     }
   });
-  document.addEventListener('click', e => { if (!e.target.closest('a,button')) input.focus(); });
+  document.addEventListener('click', e => {
+    const el = e.target;
+    if (!el || !el.closest) return;
+    if (el.closest('#plain, a, button')) return;                 /* plain view, links, buttons: leave alone */
+    if (window.scrollY > 0 && !el.closest('#term')) return;      /* reading further down: don't jump back */
+    input.focus({ preventScroll: true });
+  });
 
   /* clock */
   const clock=document.getElementById('clock');
@@ -564,18 +575,22 @@ testiamo la sicurezza (ICS/OT).</span> <span class="c-muted">prova</span> <span 
   const STAT = { ok:'<span class="c-olive">ok</span>', armed:'<span class="c-amber2">armed</span>', root:'<span class="c-amber">root</span>' };
   function bootLine([txt,st]){ const pad='.'.repeat(Math.max(2,44-txt.length));
     out(st in STAT ? `<span class="c-muted">${txt}</span> <span class="c-muted">${pad}</span> ${STAT[st]}` : `<span class="${st}">${txt}</span>`); }
+  let bootDone=false;
   function finish(){
+    if (bootDone) return;
     screen.innerHTML='';
     out(`<pre class="banner">${BANNER}</pre>`);
-    block(t('intro')); input.focus(); placeCaret();
+    block(t('intro')); input.focus({ preventScroll: true }); placeCaret();
     ot.powerOn();
+    bootDone=true;
   }
   let booted=false;
   function boot(){ if (booted) return; booted=true;
-    let i=0; (function step(){ if (i<BOOT.length){ bootLine(BOOT[i++]); setTimeout(step,150+Math.random()*120); } else setTimeout(finish,360); })();
+    let i=0; (function step(){ if (bootDone) return; if (i<BOOT.length){ bootLine(BOOT[i++]); setTimeout(step,150+Math.random()*120); } else setTimeout(finish,360); })();
   }
-  const skip=()=>{ if (!screen.querySelector('.banner')) finish(); };
-  addEventListener('keydown', e => { if (!screen.querySelector('.banner')){ e.preventDefault(); skip(); } });
+  /* skip the boot animation with any key / click; inert once the boot has finished */
+  const skip=()=>{ if (!bootDone) finish(); };
+  addEventListener('keydown', e => { if (!bootDone){ e.preventDefault(); skip(); } });
   screen.addEventListener('click', skip);
 
   boot();

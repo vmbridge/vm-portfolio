@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vmbridge.github.io/vm-portfolio/sitemap.xml
