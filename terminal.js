@@ -107,6 +107,7 @@ Builds AI products and full-stack software.
 
   <span class="c-muted">published</span>  <span class="c-bright">CVE-2026-11837</span> — ansible.posix LPE, credited by Red Hat
   <span class="c-muted">         </span>  <span class="c-bright">CVE-2026-12080</span> — QEMU guest-agent LPE, credited by Red Hat
+  <span class="c-muted">         </span>  <span class="c-bright">CVE-2026-47854</span> — SaltStack Salt LPE, credited by Salt Project
   <span class="c-muted">contrib.</span>   <span class="c-bright">CVE-2026-22874</span> — Gitea SSRF allow-list, contributor credit
   <span class="c-muted">stack</span>      Go · Python · C/C++ · full-stack · AI/LLM
 
@@ -138,6 +139,10 @@ Advanced troubleshooting and on-site commissioning.
    reported by Valentino · credited by Red Hat · CVSS 3.1: 7.3
    <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-12080-qemu-guest-agent-authorized-keys" target="_blank" rel="noopener">writeup</a>
 
+<span class="tag">CVE</span> <span class="c-bright">CVE-2026-47854</span> — SaltStack Salt LPE (symlink-following, ssh.set_auth_key)
+   reported by Valentino · credited by Salt Project · CVSS 3.1: 7.8
+   <a href="https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6" target="_blank" rel="noopener">saltproject.io</a> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-47854" target="_blank" rel="noopener">cve.org</a>
+
 <span class="tag">CVE</span> <span class="c-bright">CVE-2026-22874</span> — Gitea SSRF (incomplete webhook/migration allow-list)
    contributor credit on the Gitea advisory · CVSS 3.1: 9.6
    <a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-2r5c-gw76-rh3w" target="_blank" rel="noopener">GHSA-2r5c-gw76-rh3w</a> · <a href="https://github.com/M8seven/cve-2026-22874-gitea-ssrf-allowlist" target="_blank" rel="noopener">writeup</a>
@@ -165,6 +170,18 @@ Advanced troubleshooting and on-site commissioning.
   <dt>severity</dt><dd>7.3 HIGH · CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H</dd>
   <dt>vendor</dt><dd>Red Hat — credit accepted</dd>
   <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a></dd>
+</dl>
+
+<span class="c-amber">CVE-2026-47854</span>  <span class="c-muted">— published · credit: Valentino Paulon</span>
+<dl class="kv">
+  <dt>component</dt><dd>SaltStack Salt · ssh.set_auth_key</dd>
+  <dt>class</dt><dd>local privilege escalation</dd>
+  <dt>cwe</dt><dd>CWE-59 · Improper Link Resolution Before File Access</dd>
+  <dt>root cause</dt><dd>symlink-following write and chown of authorized_keys by the root-running minion</dd>
+  <dt>severity</dt><dd>7.8 HIGH · CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</dd>
+  <dt>fixed in</dt><dd>Salt 3006.31 · 3007.18 · 3008.6</dd>
+  <dt>vendor</dt><dd>Salt Project (Broadcom) — credit in the advisory</dd>
+  <dt>record</dt><dd><a href="https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6" target="_blank" rel="noopener">saltproject.io</a></dd>
 </dl>
 
 <span class="c-amber">CVE-2026-22874</span>  <span class="c-muted">— published · contributor: Valentino Paulon</span>
@@ -286,6 +303,7 @@ Costruisce prodotti AI e software full-stack.
 
   <span class="c-muted">pubblicato</span> <span class="c-bright">CVE-2026-11837</span> — LPE in ansible.posix, accreditata da Red Hat
   <span class="c-muted">          </span> <span class="c-bright">CVE-2026-12080</span> — LPE in QEMU guest-agent, accreditata da Red Hat
+  <span class="c-muted">          </span> <span class="c-bright">CVE-2026-47854</span> — LPE in SaltStack Salt, accreditata da Salt Project
   <span class="c-muted">contributo</span> <span class="c-bright">CVE-2026-22874</span> — SSRF nella allow-list di Gitea, credit come contributor
   <span class="c-muted">stack</span>      Go · Python · C/C++ · full-stack · AI/LLM
 
@@ -317,6 +335,10 @@ Troubleshooting avanzato e messa in servizio sul campo.
    segnalata da Valentino · accreditata da Red Hat · CVSS 3.1: 7.3
    <a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a> · <a href="https://github.com/M8seven/cve-2026-12080-qemu-guest-agent-authorized-keys" target="_blank" rel="noopener">writeup</a>
 
+<span class="tag">CVE</span> <span class="c-bright">CVE-2026-47854</span> — LPE in SaltStack Salt (symlink following, ssh.set_auth_key)
+   segnalata da Valentino · accreditata da Salt Project · CVSS 3.1: 7.8
+   <a href="https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6" target="_blank" rel="noopener">saltproject.io</a> · <a href="https://www.cve.org/CVERecord?id=CVE-2026-47854" target="_blank" rel="noopener">cve.org</a>
+
 <span class="tag">CVE</span> <span class="c-bright">CVE-2026-22874</span> — SSRF in Gitea (allow-list incompleta per webhook e migrazione)
    credit come contributor nell'advisory di Gitea · CVSS 3.1: 9.6
    <a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-2r5c-gw76-rh3w" target="_blank" rel="noopener">GHSA-2r5c-gw76-rh3w</a> · <a href="https://github.com/M8seven/cve-2026-22874-gitea-ssrf-allowlist" target="_blank" rel="noopener">writeup</a>
@@ -344,6 +366,18 @@ Troubleshooting avanzato e messa in servizio sul campo.
   <dt>severità</dt><dd>7.3 HIGH · CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H</dd>
   <dt>vendor</dt><dd>Red Hat — credit accettato</dd>
   <dt>record</dt><dd><a href="https://access.redhat.com/security/cve/CVE-2026-12080" target="_blank" rel="noopener">access.redhat.com</a></dd>
+</dl>
+
+<span class="c-amber">CVE-2026-47854</span>  <span class="c-muted">— pubblicata · credit: Valentino Paulon</span>
+<dl class="kv">
+  <dt>componente</dt><dd>SaltStack Salt · ssh.set_auth_key</dd>
+  <dt>classe</dt><dd>local privilege escalation</dd>
+  <dt>cwe</dt><dd>CWE-59 · Improper Link Resolution Before File Access</dd>
+  <dt>causa</dt><dd>scrittura e chown di authorized_keys che seguono symlink, eseguiti dal minion come root</dd>
+  <dt>severità</dt><dd>7.8 HIGH · CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H</dd>
+  <dt>corretta in</dt><dd>Salt 3006.31 · 3007.18 · 3008.6</dd>
+  <dt>vendor</dt><dd>Salt Project (Broadcom) — credit nell'advisory</dd>
+  <dt>record</dt><dd><a href="https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6" target="_blank" rel="noopener">saltproject.io</a></dd>
 </dl>
 
 <span class="c-amber">CVE-2026-22874</span>  <span class="c-muted">— pubblicata · contributor: Valentino Paulon</span>
