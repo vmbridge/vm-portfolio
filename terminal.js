@@ -113,6 +113,7 @@ Builds AI products and full-stack software.
 
   linkedin  <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">in/valentino-paulon</a>
   github    <a href="https://github.com/M8seven" target="_blank" rel="noopener">github.com/M8seven</a>
+  web       <a href="https://m8seven.github.io/" target="_blank" rel="noopener">m8seven.github.io</a>
 
 <span class="c-muted">more:</span> <span class="c-amber2">research</span> <span class="c-muted">·</span> <span class="c-amber2">cve</span>`,
       matteo:
@@ -249,7 +250,7 @@ security (ICS/OT).</span> <span class="c-muted">try</span> <span class="c-amber2
 
   Studio      <a href="mailto:info@vmbridge.dev">info@vmbridge.dev</a>
   Valentino   <a href="mailto:m87@vmbridge.dev">m87@vmbridge.dev</a>
-              <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">linkedin</a> · <a href="https://github.com/M8seven" target="_blank" rel="noopener">github</a>
+              <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">linkedin</a> · <a href="https://github.com/M8seven" target="_blank" rel="noopener">github</a> · <a href="https://m8seven.github.io/" target="_blank" rel="noopener">web</a>
   Matteo      <a href="mailto:m98@vmbridge.dev">m98@vmbridge.dev</a>
               <a href="https://www.linkedin.com/in/matteo-munafo/" target="_blank" rel="noopener">linkedin</a>
 
@@ -310,6 +311,7 @@ Costruisce prodotti AI e software full-stack.
 
   linkedin  <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">in/valentino-paulon</a>
   github    <a href="https://github.com/M8seven" target="_blank" rel="noopener">github.com/M8seven</a>
+  web       <a href="https://m8seven.github.io/" target="_blank" rel="noopener">m8seven.github.io</a>
 
 <span class="c-muted">altro:</span> <span class="c-amber2">research</span> <span class="c-muted">·</span> <span class="c-amber2">cve</span>`,
       matteo:
@@ -446,7 +448,7 @@ testiamo la sicurezza (ICS/OT).</span> <span class="c-muted">prova</span> <span 
 
   Studio      <a href="mailto:info@vmbridge.dev">info@vmbridge.dev</a>
   Valentino   <a href="mailto:m87@vmbridge.dev">m87@vmbridge.dev</a>
-              <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">linkedin</a> · <a href="https://github.com/M8seven" target="_blank" rel="noopener">github</a>
+              <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" target="_blank" rel="noopener">linkedin</a> · <a href="https://github.com/M8seven" target="_blank" rel="noopener">github</a> · <a href="https://m8seven.github.io/" target="_blank" rel="noopener">web</a>
   Matteo      <a href="mailto:m98@vmbridge.dev">m98@vmbridge.dev</a>
               <a href="https://www.linkedin.com/in/matteo-munafo/" target="_blank" rel="noopener">linkedin</a>
 
